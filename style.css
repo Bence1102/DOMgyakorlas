@@ -1,0 +1,44 @@
+body{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 20px;
+    margin: 0;
+}
+header{
+    background: blue;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px;
+    text-align: center;
+}
+
+.cim {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+article .jatekter {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    justify-content: center;
+    padding: 10px;
+    border: 5px solid #ccc;
+    border-radius: 10px;
+}
+
+.elem {
+    border: 1px solid #ccc;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    max-width: 300px;
+    
+    
+}
